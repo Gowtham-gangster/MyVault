@@ -6,6 +6,14 @@ A free Android vault for private photos, documents and notes. It works offline: 
 
 > **Early release.** This build has had little testing on real phones, and restoring from a backup has not been verified. Keep a separate copy of anything you cannot afford to lose.
 
+## Why I built MyVault
+
+I got the idea from watching my father. He tried many vault apps, but he didn't trust them, and he found them difficult to use. I built MyVault to be simple to understand and to work entirely offline.
+
+MyVault stores photos, videos, PDFs, Word documents, text notes and other files. Stored files and note text are encrypted with AES-256-GCM.
+
+It has not yet been fully tested by real users. I would value your feedback, suggested changes and ideas for improving its security.
+
 ## Features
 
 - Store documents and photos, including pictures taken with the camera
