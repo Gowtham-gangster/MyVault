@@ -1,0 +1,42 @@
+# Gradle / Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local configuration
+local.properties
+
+# Release artifacts
+release/
+
+# Local non-project outputs
+lead-finder-out/
+
+# Root source icon image
+App Icon.png
+
+# Keystores & signing secrets
+*.jks
+*.keystore
+signing.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
